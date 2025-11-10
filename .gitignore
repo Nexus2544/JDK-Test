@@ -1,0 +1,35 @@
+# Database files (optionnel - décommenter si vous ne voulez pas versionner les données)
+# database/contacts.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (si vous ajoutez Node.js plus tard)
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Build files
+dist/
+build/
+
+# Cache
+.cache/
